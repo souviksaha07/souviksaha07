@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on Data Science, Deep Learning and NLP projects
 - 📫 How to reach me: souviktfg2002@gmail.com
 - 😄 Pronouns: HE/Him
-- ⚡ Fun fact: I am a maths major. I have done an MSc in IIT Patna.
+- ⚡ Quick facts: I am a maths major. I have done MSc in mathematics from IIT Patna.
 - Coding is LOVE 🫶 
 
 <!---
